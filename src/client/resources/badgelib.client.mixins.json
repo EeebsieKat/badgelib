@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.eeebsiekat.badgelib.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["AvatarRendererMixin", "LivingEntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
