@@ -31,6 +31,7 @@ dependencies {
     implementation "maven.modrinth:badgelib:1.0.0"
 }
 ```
+*alternatively, you can build it from source, and use mavenLocal(), although I still have to test if this works as intended*
 
 Add `"badgelib": ">=1.0.0"` to `depends` in your `fabric.mod.json`.
 
