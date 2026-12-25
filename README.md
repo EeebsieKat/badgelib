@@ -22,6 +22,29 @@ Works on players and mannequins.
 ## For developers
 
 ### Add the dependency
+
+#### GitHub Pages Maven (Recommended)
+```groovy
+repositories {
+	maven {
+		name = "BadgeLib"
+		url = "https://eeebsiekat.github.io/badgelib/"
+	}
+}
+
+dependencies {
+	implementation "net.eeebsiekat:badgelib:1.0.0"
+}
+```
+
+#### Local build (`mavenLocal()`)
+If you build from source locally:
+```bash
+./gradlew publishToMavenLocal
+```
+Then add `mavenLocal()` to `repositories` and use `implementation "net.eeebsiekat:badgelib:1.0.0"` in `dependencies`.
+
+#### Modrinth Maven (once approved)
 ```groovy
 // straight from the modrinth page
 repositories {
@@ -49,8 +72,6 @@ dependencies {
     modImplementation "maven.modrinth:lzzvC6gX:rKMig6UL"
 }
 ```
-***THIS WILL ONLY WORK ONCE IT'S APPROVED ON MODRINTH!!***
-*alternatively, you can build it from source, and use mavenLocal(), although I still have to test if this works as intended*
 
 Add `"badgelib": ">=1.0.0"` to `depends` in your `fabric.mod.json`.
 
