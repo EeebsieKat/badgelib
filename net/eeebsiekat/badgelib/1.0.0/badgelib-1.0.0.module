@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.eeebsiekat",
+    "module": "badgelib",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "badgelib-1.0.0.jar",
+          "url": "badgelib-1.0.0.jar",
+          "size": 25526,
+          "sha512": "d00eb65c7ed36cf5e2631658d4301bb1f491cad2695e472cc8f6ce646da65467c98c88d86a606a0dde54cfcc5e01c8ecc03bff2695ae01d1f2fcccef4f7c023d",
+          "sha256": "574d17a88c0b53bfe143f9e55550a2fc1a0062ba711d23770d526b93a1d6fe5a",
+          "sha1": "942c7abac3edb06de6a4b70ffea5bf1190399f5c",
+          "md5": "fb2edd12960aebd5d6a073e769dfde39"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.170.1+26.4.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "badgelib-1.0.0.jar",
+          "url": "badgelib-1.0.0.jar",
+          "size": 25526,
+          "sha512": "d00eb65c7ed36cf5e2631658d4301bb1f491cad2695e472cc8f6ce646da65467c98c88d86a606a0dde54cfcc5e01c8ecc03bff2695ae01d1f2fcccef4f7c023d",
+          "sha256": "574d17a88c0b53bfe143f9e55550a2fc1a0062ba711d23770d526b93a1d6fe5a",
+          "sha1": "942c7abac3edb06de6a4b70ffea5bf1190399f5c",
+          "md5": "fb2edd12960aebd5d6a073e769dfde39"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "badgelib-1.0.0-sources.jar",
+          "url": "badgelib-1.0.0-sources.jar",
+          "size": 6504,
+          "sha512": "ea7d3272671394134cf3c132f0a1a3a1d276f02555543fdb5becf27584c5e0b8ab1a54d2bf5c70f7110eaac5f9571b2c71bf6a7b0e2a1660e20300a88767b671",
+          "sha256": "2ce7543966ad4015f1f947c870446352561fc263443ce0239fe1ea10afad5b33",
+          "sha1": "9de810c72fdd8462eccb689d3ed1a7743c10f18f",
+          "md5": "4f412e7234abb5be8cc8fbf7a0d1b804"
+        }
+      ]
+    }
+  ]
+}
