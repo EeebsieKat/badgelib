@@ -23,14 +23,34 @@ Works on players and mannequins.
 
 ### Add the dependency
 ```groovy
+// straight from the modrinth page
 repositories {
-    maven { url "https://api.modrinth.com/maven" }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        // forRepositories(fg.repository) // Uncomment when using ForgeGradle
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
 }
 
+// Standard Gradle dependency
 dependencies {
-    implementation "maven.modrinth:badgelib:1.0.0"
+    implementation "maven.modrinth:lzzvC6gX:rKMig6UL"
+}
+
+// Legacy Loom dependency
+dependencies {
+    modImplementation "maven.modrinth:lzzvC6gX:rKMig6UL"
 }
 ```
+***THIS WILL ONLY WORK ONCE IT'S APPROVED ON MODRINTH!!***
+*alternatively, you can build it from source, and use mavenLocal(), although I still have to test if this works as intended*
 
 Add `"badgelib": ">=1.0.0"` to `depends` in your `fabric.mod.json`.
 
