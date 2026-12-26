@@ -19,6 +19,14 @@ import net.eeebsiekat.badgelib.BadgeIcon;
 public final class BadgeText {
     public static final RenderStateDataKey<Component> KEY = RenderStateDataKey.create(() -> "Badges");
 
+    public static final RenderStateDataKey<Component> TITLE_KEY = RenderStateDataKey.create(() -> "Badge title");
+
+    public static @Nullable Component title(Entity entity) {
+        Badge badge = BadgeApi.title(entity);
+        return badge == null ? null
+                : Component.literal(badge.title()).withStyle(Style.EMPTY.withColor(badge.color()));
+    }
+
     public static @Nullable Component build(Entity entity) {
         return build(BadgeApi.visible(entity));
     }

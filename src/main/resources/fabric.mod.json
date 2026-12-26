@@ -5,7 +5,8 @@
   "name": "Badge Library",
   "environment": "*",
   "entrypoints": {
-    "main": ["net.eeebsiekat.badgelib.BadgeLib"]
+    "main": ["net.eeebsiekat.badgelib.BadgeLib"],
+    "client": ["net.eeebsiekat.badgelib.client.BadgeLibClient"]
   },
   "mixins": [
     { "config": "badgelib.client.mixins.json", "environment": "client" }

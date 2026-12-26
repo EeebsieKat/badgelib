@@ -15,5 +15,6 @@ abstract class AvatarRendererMixin {
     @Inject(method = "extractRenderState(Lnet/minecraft/world/entity/Avatar;Lnet/minecraft/client/renderer/entity/state/AvatarRenderState;F)V", at = @At("TAIL"))
     private void badgelib$addBadges(Avatar entity, AvatarRenderState state, float partialTicks, CallbackInfo ci) {
         state.setData(BadgeText.KEY, state.nameTag == null ? null : BadgeText.build(entity));
+        state.setData(BadgeText.TITLE_KEY, state.nameTag == null ? null : BadgeText.title(entity));
     }
 }
